@@ -30,11 +30,11 @@ Arena: https://battle.training/ · Ladder: https://battle.training/ladder
 - Anti-stuck: a hull that has barely moved for 40 ticks reverses and
   turns for ~1 second.
 
-## Status (as of 2026-12-20 01:23 Beijing time)
+## Status (as of 2026-12-23 23:36 Beijing time)
 
-- Ranked sets played: 2 of 100 required by the campaign
-- Ladder rating vs house-starter: 870 vs 848
-- Set record so far: 0W–2L (both losses to ~1175–1200-rated new bots)
+- Ranked sets played: 100 of 100 required by the campaign
+- Ladder rating vs house-starter: 1007 vs 844 (active v2; v1 played 1 set at rating 879)
+- Set record: 42W–30L–28D overall (active v2: 42W–29L–28D over 99 sets)
 
 These numbers move as more ranked sets are played; the bot page linked
 above always shows the current record.
